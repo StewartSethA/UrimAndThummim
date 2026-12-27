@@ -1,0 +1,5 @@
+weights/
+third_party/
+out/
+__pycache__/
+*.u8

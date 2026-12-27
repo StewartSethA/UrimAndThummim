@@ -1,0 +1,12 @@
+Images, maps and data in this repository
+
+The files in images/, data/ and verify/*.png are derived from Vesuvius Challenge data
+(the PHerc0125 CT scan 20250821151825-9.362um-113keV) and from the outputs of
+Priyank Aranke's Studio soft-loss model (weights CC BY-NC 4.0) and of the stock reader_v3 model.
+
+They are made available under the Creative Commons Attribution-NonCommercial 4.0
+International License (CC BY-NC 4.0), https://creativecommons.org/licenses/by-nc/4.0/legalcode,
+subject to the Vesuvius Challenge data terms (https://scrollprize.org/data and
+https://dl.ash2txt.org/LICENSE.txt), which also apply to any use of these files.
+
+The code in this repository is licensed separately under the MIT License (LICENSE).

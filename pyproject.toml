@@ -1,0 +1,6 @@
+[project]
+name = "urim-and-thummim"
+version = "0.1.0"
+description = "Reproduction of the PHerc0125 First Letters ink map and image (dynamic-render ink inference, consensus, submission image)"
+requires-python = ">=3.12"
+dependencies = ["torch==2.13.0", "triton==3.7.1", "numpy==2.5.2", "pillow==12.3.0", "tifffile==2026.8.23", "safetensors==0.8.0"]

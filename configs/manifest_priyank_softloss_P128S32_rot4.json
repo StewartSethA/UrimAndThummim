@@ -1,0 +1,10 @@
+{
+ "family": "priyank_softloss_P128S32_rot4",
+ "builder": "priyank_studio_tta:build",
+ "path": "../urim/models",
+ "ckpt": "weights/studio-softloss-20261023-ema.safetensors",
+ "weights": "ema",
+ "window": {"P": 128, "S": 32, "D": 17},
+ "config": {"code_dir": "third_party/vesuvius-studio-multiscroll-cpt/studio-multiscroll-cpt-20261023/hf", "plane_order": "up", "amp": "fp16", "tta": "rot4"},
+ "provenance": {"model": "Priyank Aranke, Studio soft-loss EMA 2026-10-23, 223 M parameters", "tta": "rot4 (0/90/180/270 degrees, outputs rotated back and averaged)"}
+}

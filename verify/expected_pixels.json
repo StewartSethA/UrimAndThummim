@@ -1,0 +1,68 @@
+{
+ "priyank_softloss_P128S32_rot4_s0_rev.png": {
+  "shape": [
+   5248,
+   2153
+  ],
+  "pixel_sha256": "e2d356d5ad5d7ecd0abe37353e3d828cfd0829d9d2ddb862e47bf37a820501ff"
+ },
+ "priyank_softloss_P128S32_rot4_s1_rev.png": {
+  "shape": [
+   5248,
+   2153
+  ],
+  "pixel_sha256": "efd725e1a1a4f40830e3c7ed217f442896b87ab5d8af4a0e92ecb835b3ebca7b"
+ },
+ "priyank_softloss_P128S32_rot4_s2_rev.png": {
+  "shape": [
+   5248,
+   2153
+  ],
+  "pixel_sha256": "7ed128028dbc3e95f0b548de0bdd7b0afdc15c750e5d0b408b46e48178108fb4"
+ },
+ "priyank_softloss_P128S32_rot4_s3_rev.png": {
+  "shape": [
+   5248,
+   2025
+  ],
+  "pixel_sha256": "5ae1e65cfa4adcc5a961b03310b2129982ea6fc2e9e08aff2a2d1231d0167420"
+ },
+ "priyank_S32rot4__bbox_r8832_c57800.png": {
+  "shape": [
+   5248,
+   8100
+  ],
+  "pixel_sha256": "54a7a7dd93e0da46634ababc2726877fe711d8699be9d82bf33b23ccbd7281bd"
+ },
+ "consensus_max__bbox_r8832_c57800.png": {
+  "shape": [
+   5248,
+   8100
+  ],
+  "pixel_sha256": "9e65552233002156dec376ef29ba1628fb987e4f9084a492f2b066e6d5f9d410"
+ },
+ "PHerc0125_full_w068-096__regionC_consensus_max.png": {
+  "shape": [
+   5422,
+   8148,
+   3
+  ],
+  "pixel_sha256": "775d48bb524d20a233b66a6fcf13d114d192e48a2db2f8fe9960cd345ff4d342"
+ },
+ "PHerc0125_full_w068-096__regionC_consensus_max__ct_only.png": {
+  "shape": [
+   5248,
+   8100,
+   3
+  ],
+  "pixel_sha256": "e14f00e64ac50cfadd4e6061b0dcf65c946573fec66e19cb30c4c0e7978e5615"
+ },
+ "PHerc0125_full_w068-096__regionC_consensus_max__ink_only.png": {
+  "shape": [
+   5248,
+   8100,
+   3
+  ],
+  "pixel_sha256": "3e2b2f2e118f5dd7345cc226179a134b6e5f96bacffc5b7a6a1fa4ef62835793"
+ }
+}
